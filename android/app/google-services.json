@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "700139947207",
+    "firebase_url": "https://jm26ass3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "jm26ass3",
+    "storage_bucket": "jm26ass3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700139947207:android:a0727a4c19de9c1d06eae2",
+        "android_client_info": {
+          "package_name": "com.example.azimassma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ_tLbcHBKi2s-01RMpq295Ky6p01lHu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
